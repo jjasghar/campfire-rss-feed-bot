@@ -1,0 +1,41 @@
+# Campfire RSS Feed Bot Configuration
+
+[campfire]
+# Your Campfire instance base URL
+base_url = "https://campfire.example.com"
+# Room ID (from the URL path)
+room_id = "1"
+# Room hash (from the URL path)
+room_hash = "3-NbIw5slbr7Nw"
+
+[bot]
+# Bot name for identification
+name = "RSSBot"
+# How often to check feeds (in seconds)
+check_interval = 300
+# Startup message (supports {feeds_count} and {check_interval} placeholders)
+startup_message = "🤖 RSS News Bot online! Monitoring {feeds_count} news feeds every {check_interval} seconds. Breaking news marked with 🚨"
+# Goodbye message
+goodbye_message = "📰 RSS News Bot signing off! Thanks for staying informed. Goodbye! 👋"
+
+# RSS Feeds to monitor
+[feeds]
+CNN = "http://rss.cnn.com/rss/edition.rss"
+"BBC News" = "http://feeds.bbci.co.uk/news/rss.xml"
+"Reuters Breaking" = "https://feeds.reuters.com/reuters/breakingNews"
+"AP Breaking News" = "https://feeds.apnews.com/rss/apf-breakingnews"
+"Reuters World" = "https://feeds.reuters.com/reuters/worldNews"
+"Sky News" = "https://feeds.skynews.com/feeds/rss/world.xml"
+"NPR News" = "https://feeds.npr.org/1001/rss.xml"
+"CBS News" = "https://www.cbsnews.com/latest/rss/main"
+"ABC News" = "https://abcnews.go.com/abcnews/topstories"
+"Al Jazeera" = "https://www.aljazeera.com/xml/rss/all.xml"
+
+# Optional: Bit.ly URL shortening
+[bitly]
+# Get your access token from https://bitly.com/a/oauth_apps
+access_token = ""
+
+# Optional: Additional feeds you want to add
+# [feeds.custom]
+# "Tech News" = "https://example.com/tech-rss.xml"
